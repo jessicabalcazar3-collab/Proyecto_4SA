@@ -1,0 +1,17 @@
+# NetBeans
+build/
+dist/
+nbproject/private/
+nbbuild/
+nbdist/
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Archivos compilados
+*.class
+
+# Temporales
+*.log
+*.tmp
