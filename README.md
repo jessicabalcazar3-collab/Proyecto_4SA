@@ -4,8 +4,12 @@ Sistema de gestión de reservas de canchas deportivas.
 Aplicación de escritorio en Java (NetBeans) conectada a MySQL mediante JDBC.
 
 **Universidad Agraria del Ecuador**
-Carrera de Ciencias de la Computación (modalidad en línea)
-Asignatura: Lenguaje de Programación 3, 4.º semestre, paralelo 4SA
+Carrera de Ciencias de la Computación (modalidad en línea) 
+
+Asignatura: Lenguaje de Programación 3
+
+paralelo 4SA
+
 Docente: Ing. Bryan Vélez, MSc.
 
 ## Grupo 12
