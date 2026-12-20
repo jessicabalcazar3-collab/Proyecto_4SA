@@ -53,10 +53,9 @@ El script `.sql` está en la carpeta `database/`.
 4. Ejecutar el proyecto.
 
 ## Estructura del repositorio
-- `docs/`: documentos del proyecto (propuesta, especificación y manuales)
-- `database/`: script SQL
-- `src/`: código fuente de la aplicación
 
-- `docs/`: documentos del proyecto (propuesta, especificación y manuales)
+- `Proyecto_4SA/`: documentos del proyecto (propuesta y especificación)
+- `database/`: script SQL
+- `ReservaCanchaPro/`: código fuente de la aplicación (proyecto de NetBeans)
 - `database/`: script SQL
 - `src/`: código fuente de la aplicación
